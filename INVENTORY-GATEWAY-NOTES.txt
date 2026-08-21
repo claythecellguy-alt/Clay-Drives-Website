@@ -1,0 +1,24 @@
+CLAY DRIVES — LIVE INVENTORY GATEWAY
+
+This version replaces the sample inventory cards with a live gateway to Kamloops Ram inventory.
+
+Gateway links included:
+- All inventory
+- New vehicles
+- Pre-owned vehicles
+- Ram 1500
+- Ram 2500 HD
+- Ram 3500 HD
+- Jeep Wrangler
+- Finance application
+
+The dealership remains the source of truth for vehicle availability, prices and sold units. No manual inventory maintenance is required on ClayDrives.ca for these gateway links.
+
+Deployment (from this folder on your PC):
+1. npm install
+2. npm run build
+3. git add .
+4. git commit -m "Add live Kamloops Ram inventory gateway"
+5. git push
+
+Because GitHub is connected to Vercel, the push to main should trigger an automatic deployment to www.claydrives.ca.

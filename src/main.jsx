@@ -56,7 +56,7 @@ function App() {
           <span><strong>CLAY DRIVES</strong><small>Kamloops Vehicle Specialist</small></span>
         </a>
         <nav aria-label="Primary navigation">
-          <a href="#inventory">Inventory</a><a href="#services">How it works</a><a href="#calculator">Calculator</a><a href="#about">About</a>
+          <a href="#inventory">Live Inventory</a><a href="#services">How it works</a><a href="#calculator">Calculator</a><a href="#about">About</a>
         </nav>
         <a className="header-cta" href={`tel:${PHONE_LINK}`}>Call {PHONE_DISPLAY}</a>
       </header>
@@ -90,16 +90,51 @@ function App() {
           </div>
         </section>
 
-        <section id="inventory" className="section dark">
-          <div className="section-heading left"><span>INVENTORY READY</span><h2>Start with a category. Clay can source the right fit.</h2></div>
-          <div className="filters">{['All','Truck','SUV','EV','Hybrid'].map(x => <button className={filter===x?'active':''} onClick={()=>setFilter(x)} key={x}>{x}</button>)}</div>
-          <div className="inventory-grid">
-            {filtered.map(v => <article className="vehicle-card" key={v.id}>
-              <div className={`vehicle-art ${v.type.toLowerCase()}`}><span>{v.type}</span><div className="vehicle-silhouette">▰</div></div>
-              <div className="vehicle-body"><div className="vehicle-meta">{v.year} · {v.km}</div><h3>{v.make} {v.model}</h3><p>{v.trim}</p><div className="vehicle-footer"><span>{v.note}</span><a href={`sms:${PHONE_LINK}?&body=${encodeURIComponent(`Hi Clay — tell me about the ${v.year} ${v.make} ${v.model} ${v.trim}.`)}`}>Ask Clay →</a></div></div>
-            </article>)}
+        <section id="inventory" className="section dark inventory-gateway-section">
+          <div className="section-heading left gateway-heading">
+            <span>LIVE DEALERSHIP INVENTORY</span>
+            <h2>Shop the full Kamloops Ram inventory — live.</h2>
+            <p>Browse the dealership's current inventory directly from Clay Drives. New arrivals, price changes and sold units are managed on Kamloops Ram's live inventory, so you are always looking at the latest available selection.</p>
           </div>
-          <p className="inventory-note">Sample inventory layout. Replace these cards with live units, Marketplace links or your dealership inventory feed whenever you are ready.</p>
+
+          <div className="gateway-hero-card">
+            <div>
+              <div className="gateway-kicker">KAMLOOPS RAM · LIVE INVENTORY</div>
+              <h3>See everything available right now.</h3>
+              <p>Open the full dealership inventory, then text Clay with the vehicle, stock number or screenshot you like. Clay will take it from there.</p>
+            </div>
+            <div className="gateway-actions">
+              <a className="btn primary" href="https://www.kamloopsram.com/inventory/" target="_blank" rel="noreferrer">View All Inventory ↗</a>
+              <a className="btn secondary" href={`sms:${PHONE_LINK}?&body=${encodeURIComponent('Hi Clay — I am shopping the Kamloops Ram inventory from claydrives.ca. Can you help me find the right vehicle?')}`}>Text Clay</a>
+            </div>
+          </div>
+
+          <div className="gateway-grid">
+            <a className="gateway-card" href="https://www.kamloopsram.com/inventory/new/" target="_blank" rel="noreferrer">
+              <span className="gateway-icon">NEW</span><h3>New Vehicles</h3><p>Shop brand-new Ram, Jeep, Dodge and Chrysler inventory.</p><strong>Browse New ↗</strong>
+            </a>
+            <a className="gateway-card" href="https://www.kamloopsram.com/inventory/used/" target="_blank" rel="noreferrer">
+              <span className="gateway-icon">USED</span><h3>Pre-Owned</h3><p>Cars, trucks and SUVs across multiple makes and price ranges.</p><strong>Browse Pre-Owned ↗</strong>
+            </a>
+            <a className="gateway-card" href="https://www.kamloopsram.com/inventory/newspecials/ram-1500-kamloops-british-columbia-c1m58mo310vlp/" target="_blank" rel="noreferrer">
+              <span className="gateway-icon">1500</span><h3>Ram 1500</h3><p>Half-ton capability, comfort and current new-truck offers.</p><strong>Shop Ram 1500 ↗</strong>
+            </a>
+            <a className="gateway-card" href="https://www.kamloopsram.com/inventory/newspecials/ram-2500-kamloops-british-columbia-m58mo549vlp/" target="_blank" rel="noreferrer">
+              <span className="gateway-icon">2500</span><h3>Ram 2500 HD</h3><p>Heavy-duty towing, hauling and work-ready configurations.</p><strong>Shop Ram 2500 ↗</strong>
+            </a>
+            <a className="gateway-card" href="https://www.kamloopsram.com/inventory/new-2026-ram-3500-kamloops-british-columbia-c1y2026m58mo742vlp/" target="_blank" rel="noreferrer">
+              <span className="gateway-icon">3500</span><h3>Ram 3500 HD</h3><p>Serious heavy-duty capability, including Cummins-equipped trucks.</p><strong>Shop Ram 3500 ↗</strong>
+            </a>
+            <a className="gateway-card" href="https://www.kamloopsram.com/inventory/jeep-wrangler-kamloops-british-columbia-m16mo969vlp/" target="_blank" rel="noreferrer">
+              <span className="gateway-icon">4×4</span><h3>Jeep Wrangler</h3><p>Trail-ready 4x4 inventory for BC adventures.</p><strong>Shop Wrangler ↗</strong>
+            </a>
+          </div>
+
+          <div className="gateway-footer">
+            <div><strong>Found one you like?</strong><span>Send Clay the stock number or vehicle link for direct help.</span></div>
+            <a className="btn gold" href={`sms:${PHONE_LINK}?&body=${encodeURIComponent('Hi Clay — I found a vehicle in the Kamloops Ram inventory. Here is the stock number / link: ')}`}>Send Vehicle to Clay</a>
+            <a className="gateway-finance-link" href="https://www.kamloopsram.com/finance-application/" target="_blank" rel="noreferrer">Finance Application ↗</a>
+          </div>
         </section>
 
         <section id="calculator" className="section calculator-section">

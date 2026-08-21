@@ -2,6 +2,3 @@ node_modules
 dist
 .vercel
 .env*
-
-.vercel
-.env*.local
