@@ -22,3 +22,15 @@
 .gateway-footer strong,.gateway-footer span{display:block}.gateway-footer strong{color:white;font-size:1.05rem}.gateway-footer span{color:#9eabba;font-size:.84rem;margin-top:4px}.gateway-finance-link{color:var(--gold);font-weight:850;font-size:.86rem;white-space:nowrap}
 @media(max-width:980px){.gateway-hero-card{grid-template-columns:1fr}.gateway-actions{grid-template-columns:1fr 1fr}.gateway-grid{grid-template-columns:1fr 1fr}.gateway-footer{grid-template-columns:1fr 1fr}.gateway-finance-link{text-align:right}}
 @media(max-width:650px){.gateway-hero-card{padding:24px}.gateway-actions{grid-template-columns:1fr}.gateway-grid{grid-template-columns:1fr}.gateway-card{min-height:0}.gateway-card p{min-height:0}.gateway-footer{grid-template-columns:1fr}.gateway-finance-link{text-align:left}}
+
+/* Secure financing gateway */
+.finance-section{background:linear-gradient(135deg,#0b0b0b 0%,#15120b 100%);color:white;display:grid;grid-template-columns:1fr .85fr;gap:70px;align-items:center;border-top:1px solid rgba(216,173,91,.16);border-bottom:1px solid rgba(216,173,91,.16)}
+.finance-copy h2{font-family:Georgia,serif;font-weight:500;font-size:clamp(2.25rem,4vw,4rem);line-height:1.05;margin:12px 0 18px;letter-spacing:-.03em}
+.finance-copy>p{color:#b7c1ce;font-size:1.05rem;max-width:760px}
+.finance-security-list{display:grid;gap:0;margin-top:34px;border:1px solid rgba(255,255,255,.11)}
+.finance-security-list div{display:grid;grid-template-columns:54px 1fr;align-items:center;gap:16px;padding:16px 18px;border-bottom:1px solid rgba(255,255,255,.10)}
+.finance-security-list div:last-child{border-bottom:0}.finance-security-list strong{color:var(--gold);font-size:.76rem;letter-spacing:.16em}.finance-security-list span{color:#e9edf2;font-weight:700}
+.finance-card{background:#fff;color:var(--ink);padding:38px;box-shadow:0 24px 70px rgba(0,0,0,.35);border-top:5px solid var(--gold)}
+.finance-lock{font-size:2.1rem;margin-bottom:8px}.finance-badge{font-size:.72rem;font-weight:900;letter-spacing:.15em;color:#8c6717}.finance-card h3{font-family:Georgia,serif;font-size:2rem;font-weight:500;margin:12px 0}.finance-card p{color:var(--muted);margin-bottom:24px}.finance-card .finance-text{margin-top:12px;background:#0b0b0b;color:white}.finance-card small{display:block;margin-top:18px;color:#6f7784;line-height:1.45}
+@media(max-width:980px){.finance-section{grid-template-columns:1fr}.finance-card{max-width:760px}}
+@media(max-width:650px){.finance-card{padding:26px}.finance-security-list div{grid-template-columns:42px 1fr}}

@@ -4,6 +4,7 @@ import './styles.css';
 
 const PHONE_DISPLAY = '250-214-0044';
 const PHONE_LINK = '12502140044';
+const FINANCE_URL = 'https://www.kamloopsram.com/finance-application/';
 
 const inventory = [
   { id: 1, year: '2025', make: 'Chevrolet', model: 'Silverado 1500', trim: 'Trail Boss', type: 'Truck', km: 'Low km', note: 'Duramax capability' },
@@ -56,7 +57,7 @@ function App() {
           <span><strong>CLAY DRIVES</strong><small>Kamloops Vehicle Specialist</small></span>
         </a>
         <nav aria-label="Primary navigation">
-          <a href="#inventory">Live Inventory</a><a href="#services">How it works</a><a href="#calculator">Calculator</a><a href="#about">About</a>
+          <a href="#inventory">Live Inventory</a><a href="#financing">Financing</a><a href="#services">How it works</a><a href="#calculator">Calculator</a><a href="#about">About</a>
         </nav>
         <a className="header-cta" href={`tel:${PHONE_LINK}`}>Call {PHONE_DISPLAY}</a>
       </header>
@@ -70,6 +71,7 @@ function App() {
             <p>Proudly serving Kamloops, Merritt, Kelowna and the entire Interior BC with hand-picked inventory, fast approvals and straight-up deals.</p>
             <div className="hero-actions">
               <a className="btn primary" href="#vehicle-request">Find My Vehicle</a>
+              <a className="btn secondary" href="#financing">Get Pre-Approved</a>
               <a className="btn secondary" href={`sms:${PHONE_LINK}?&body=Hi%20Clay%20%E2%80%94%20I%20found%20you%20on%20claydrives.ca%20and%20I%20need%20help%20finding%20a%20vehicle.`}>Text Clay</a>
             </div>
             <div className="hero-proof"><span>✓ Local Kamloops service</span><span>✓ Trade-in support</span><span>✓ Financing guidance</span></div>
@@ -133,7 +135,29 @@ function App() {
           <div className="gateway-footer">
             <div><strong>Found one you like?</strong><span>Send Clay the stock number or vehicle link for direct help.</span></div>
             <a className="btn gold" href={`sms:${PHONE_LINK}?&body=${encodeURIComponent('Hi Clay — I found a vehicle in the Kamloops Ram inventory. Here is the stock number / link: ')}`}>Send Vehicle to Clay</a>
-            <a className="gateway-finance-link" href="https://www.kamloopsram.com/finance-application/" target="_blank" rel="noreferrer">Finance Application ↗</a>
+            <a className="gateway-finance-link" href="#financing">Secure Financing →</a>
+          </div>
+        </section>
+
+        <section id="financing" className="section finance-section">
+          <div className="finance-copy">
+            <span className="eyebrow">SECURE FINANCING</span>
+            <h2>Apply online through Kamloops Ram's secure finance application.</h2>
+            <p>Your credit application may include sensitive personal and financial information. For privacy and security, Clay Drives does not collect, store or email your SIN, date of birth, income or credit details.</p>
+            <div className="finance-security-list">
+              <div><strong>01</strong><span>Start from Clay Drives</span></div>
+              <div><strong>02</strong><span>Complete the secure Kamloops Ram application</span></div>
+              <div><strong>03</strong><span>Text Clay when you've submitted it</span></div>
+            </div>
+          </div>
+          <div className="finance-card">
+            <div className="finance-lock" aria-hidden="true">🔒</div>
+            <div className="finance-badge">KAMLOOPS RAM · SECURE APPLICATION</div>
+            <h3>Ready to get pre-approved?</h3>
+            <p>The button below opens the dealership's official HTTPS finance application in a new tab. Your sensitive information stays in the dealership's finance process — not on Clay Drives.</p>
+            <a className="btn gold full" href={FINANCE_URL} target="_blank" rel="noreferrer">Open Secure Finance Application ↗</a>
+            <a className="btn finance-text full" href={`sms:${PHONE_LINK}?&body=${encodeURIComponent('Hi Clay — I submitted the Kamloops Ram finance application from claydrives.ca. Please let me know the next step.')}`}>I Applied — Text Clay</a>
+            <small>Do not email SIN or other sensitive credit information. If you need help before applying, call or text Clay directly.</small>
           </div>
         </section>
 
@@ -169,8 +193,8 @@ function App() {
         </section>
       </main>
 
-      <footer><div className="brand footer-brand"><span className="brand-mark">CD</span><span><strong>CLAY DRIVES</strong><small>Kamloops, British Columbia</small></span></div><p>Personal vehicle assistance for Kamloops and Interior BC.</p><div className="footer-links"><a href={`tel:${PHONE_LINK}`}>{PHONE_DISPLAY}</a><a href={`sms:${PHONE_LINK}`}>Text Clay</a><a href="#top">Back to top ↑</a></div><small className="legal">Payment estimates are for illustration only and are not an offer of credit. Financing is subject to approval. Taxes, fees and vehicle-specific terms may apply.</small></footer>
-      <div className="mobile-bar"><a href={`tel:${PHONE_LINK}`}>Call</a><a href={`sms:${PHONE_LINK}?&body=Hi%20Clay%20%E2%80%94%20I%20found%20you%20on%20claydrives.ca.`}>Text Clay</a><a href="#vehicle-request">Find a Vehicle</a></div>
+      <footer><div className="brand footer-brand"><span className="brand-mark">CD</span><span><strong>CLAY DRIVES</strong><small>Kamloops, British Columbia</small></span></div><p>Personal vehicle assistance for Kamloops and Interior BC.</p><div className="footer-links"><a href={`tel:${PHONE_LINK}`}>{PHONE_DISPLAY}</a><a href={`sms:${PHONE_LINK}`}>Text Clay</a><a href="#financing">Secure Financing</a><a href="#top">Back to top ↑</a></div><small className="legal">Payment estimates are for illustration only and are not an offer of credit. Financing is subject to approval. Taxes, fees and vehicle-specific terms may apply.</small></footer>
+      <div className="mobile-bar"><a href={`tel:${PHONE_LINK}`}>Call</a><a href="#financing">Apply</a><a href="#vehicle-request">Find a Vehicle</a></div>
     </>
   );
 }

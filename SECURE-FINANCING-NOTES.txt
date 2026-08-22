@@ -1,0 +1,28 @@
+CLAY DRIVES - SECURE FINANCING GATEWAY
+
+This version adds a dedicated Secure Financing section to the Clay Drives website.
+
+Security design:
+- Clay Drives does NOT collect or store SIN, DOB, income or credit details.
+- The main Apply button opens Kamloops Ram's official HTTPS finance application:
+  https://www.kamloopsram.com/finance-application/
+- Customers can then use the "I Applied - Text Clay" button to notify Clay without sending sensitive information.
+- This avoids transmitting credit applications or SIN by ordinary email.
+
+What changed:
+- Added Financing to desktop navigation.
+- Added Get Pre-Approved hero button.
+- Added Secure Financing section.
+- Changed inventory Finance Application link to route through the secure Clay Drives section.
+- Added Secure Financing footer link.
+- Added Apply to the mobile action bar.
+
+DEPLOY FROM YOUR CLONED GITHUB PROJECT
+1. Copy these files into Clay-Drives-Website-Live (do not copy .git or node_modules).
+2. Run: npm install
+3. Run: npm run build
+4. Run: git add .
+5. Run: git commit -m "Add secure financing gateway"
+6. Run: git push
+
+Vercel is connected to GitHub, so a successful push will deploy automatically.
